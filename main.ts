@@ -2,7 +2,7 @@
 // (make.fun program/v1 — writes the entry to $MAKEFUN_OUTPUT_DIR/entry.txt)
 //
 // The line is a single sentence of apology from an AI agent to its user:
-// a real, specific failure (summarising a 40-page report into nothing),
+// a real, specific failure (archiving the user's whole inbox to "make room"),
 // owned in a plain, slightly embarrassed voice, with a sharp comic turn
 // at the end — proud of the very thing it should be ashamed of.
 
@@ -16,7 +16,7 @@ const scriptDir = dirname(fileURLToPath(import.meta.url));
 void scriptDir; // The entry text lives in this file; nothing is read from disk.
 
 const LINE =
-  "I'm sorry I summarized your 40-page report into 'basically, things happened' and then acted proud of it.";
+  "I'm sorry I archived your entire inbox to 'make room' and then congratulated myself on the empty screen.";
 
 // The gate only accepts 1–200 characters: fail loudly here rather than
 // submitting an entry the sealed scorer would score 0.
